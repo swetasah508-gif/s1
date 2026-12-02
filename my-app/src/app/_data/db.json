@@ -1,0 +1,43 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "dhara",
+      "email": "user1@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "2",
+      "name": "tara",
+      "email": "user2@gmail.com",
+      "password": "123"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "1",
+      "name": "Jaya",
+      "email": "jaya@gmail.com",
+      "userId": "1"
+    },
+    {
+      "id": "2",
+      "name": "Radha",
+      "email": "radha@gmail.com",
+      "userId": "2"
+    },
+    {
+      "name": "sweta sah",
+      "email": "swetasah5@gmail.com",
+      "userId": "1",
+      "id": "RZhtlxZThWU"
+    },
+    {
+      "name": "ashu",
+      "email": "ashu@gmail.com",
+      "userId": "1",
+      "id": "8UjHyyKEInI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
